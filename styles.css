@@ -1,0 +1,21 @@
+@font-face {
+    font-family: "Inter";
+    src: url("./assets/fonts/Inter-VariableFont_slnt\,wght.ttf") format("truetype");
+    font-weight: 400 800;
+}
+
+:root {
+    --orange: hsl(35, 77%, 62%);
+    --red: hsl(5, 85%, 63%);
+    --white: hsl(36, 100%, 99%);
+    --grey-light: hsl(233, 8%, 79%);
+    --grey-dark: hsl(236, 13%, 42%);
+    --black: hsl(240, 100%, 5%);
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    font-family: "Inter" sans-serif;
+    box-sizing: border-box;
+}
