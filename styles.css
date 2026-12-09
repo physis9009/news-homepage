@@ -157,6 +157,47 @@ main > * {
     color: var(--grey-dark);
 }
 
+.overlay {
+    position: fixed;
+    background-color: rgba(0, 0, 0, 0.5);
+    /* 让蒙版铺满页面 */
+    inset: 0;
+    z-index: 100;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+}
+
+.overlay > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    gap: 6rem;
+
+    box-sizing: border-box;
+    padding: 1rem;
+    background-color: var(--white);
+    min-width: 16.5rem;
+    font-size: 1.25rem;
+}
+
+.overlay > div > img {
+    align-self: flex-end;
+}
+
+.overlay > div > nav {
+    align-self: flex-start;
+
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.overlay[hidden] {
+    display: none;
+}
+
 @media (min-width: 60rem) {
     body {
         padding: 6rem 10rem;
@@ -172,6 +213,11 @@ main > * {
         display: flex;
         flex-direction: row;
         gap: 2.5rem;
+    }
+
+    header nav span:hover {
+        color: var(--red);
+        cursor: pointer;
     }
 
     header .menu {
@@ -223,6 +269,12 @@ main > * {
         justify-self: start;
     }
 
+    .main-feature span:hover {
+        background-color: var(--black);
+        color: var(--white);
+        cursor: pointer;
+    }
+
     .new {
         padding: 1rem 1rem 0;
         margin: 0;
@@ -238,12 +290,22 @@ main > * {
         font-size: 1.25rem;
     }
 
+    .new > div > h3:hover {
+        color: var(--orange);
+        cursor: pointer;
+    }
+
     .new > div > p {
         font-size: 1rem;
     }
 
     .card > img {
         height: 8rem;
+    }
+
+    .card h2:hover  {
+        color: var(--red);
+        cursor: pointer;
     }
 
     .card1 {
